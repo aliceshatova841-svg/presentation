@@ -52,7 +52,7 @@ h1{margin:8px 0 6px;font-size:30px;color:#a3182f}
 </section>
 </main>
 <script>
-const DATA={"Алёна": "vvXiiOO1/Pw=", "Андрей": "vvvigOO3/cux06TR", "Денис": "vvPigOKK/cux1aTfvtU=", "Данилов": "vvnii+KC/PKw4Q==", "Оксана": "vvfii+Om/c6x3g==", "Серёжа": "vvzjoeO//cM=", "Марина": "vvfijeKD/POx26TY", "Витя": "vvPiheKK/cuw7w==", "Галя": "vvniiuO2/cOx06TR", "Лёша": "vsbiheO3/OKx2KTR", "Нина": "vvTigOKM/Pw=", "Олеся": "vvriiOKK/cM="},NAMES=["Алёна", "Андрей", "Денис", "Данилов", "Оксана", "Серёжа", "Марина", "Витя", "Галя", "Лёша", "Нина", "Олеся"],KEY="ng2027-santa";
+const DATA={"Алёна": "vvXiiOO1/Pw=", "Андрей": "vvvigOO3/cux06TR", "Денис": "vvPigOKK/cux1aTfvtU=", "Данил": "vvnii+KC/PKw4Q==", "Оксана": "vvfii+Om/c6x3g==", "Серёжа": "vvzjoeO//cM=", "Марина": "vvfijeKD/POx26TY", "Витя": "vvPiheKK/cuw7w==", "Галя": "vvniiuO2/cOx06TR", "Лёша": "vsbiheO3/OKx2KTR", "Нина": "vvTigOKM/Pw=", "Олеся": "vvriiOKK/cM="},NAMES=["Алёна", "Андрей", "Денис", "Данилов", "Оксана", "Серёжа", "Марина", "Витя", "Галя", "Лёша", "Нина", "Олеся"],KEY="ng2027-santa";
 function dec(s){const b=atob(s),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i)^KEY.charCodeAt(i%KEY.length);return new TextDecoder().decode(a)}
 function load(){try{return localStorage.getItem("santa_me")}catch(e){return null}}
 function save(n){try{localStorage.setItem("santa_me",n)}catch(e){}}
