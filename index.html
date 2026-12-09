@@ -1,204 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Мы — команда · Золотая середина</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тайный Санта</title>
 <style>
-:root{--bg:#F2F6F5;--ink:#14262B;--mute:#566a6e;--card:#fff;--line:#D3DEDC;--gold:#A87A12;--goldbg:#F6E7BC;--teal:#1F5C63;--ok:#1E7B4F;
---serif:"Literata",Georgia,serif;--sans:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif}
-@media(prefers-color-scheme:dark){:root{--bg:#0E1B1F;--ink:#E7EFEE;--mute:#9DB1B3;--card:#162a2f;--line:#27424a;--gold:#E2B24C;--goldbg:#3a3014;--teal:#6CC0C9;--ok:#5FD29A}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-text-size-adjust:100%}
-h1,h2,h3{font-family:var(--serif);line-height:1.15;margin:0}
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
-nav a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;font-weight:500;padding:6px 12px;border-radius:99px}
-nav a:hover,nav a:focus-visible{background:var(--goldbg);color:var(--ink);outline:none}
-header{padding:72px 20px 56px;max-width:880px;margin:0 auto}
-header p.a{color:var(--gold);font-weight:600;margin:0 0 14px}
-header h1{font-size:clamp(40px,10vw,84px);font-weight:700;letter-spacing:-.02em}
-header p.s{font-size:19px;color:var(--mute);max-width:34em;margin:20px 0 0}
-.mean{display:flex;height:6px;margin-top:36px;border-radius:3px;overflow:hidden}
-.mean i{display:block;background:var(--teal);width:61.8%}.mean b{display:block;background:var(--gold);width:38.2%}
-main{max-width:880px;margin:0 auto;padding:0 20px 80px}
-section{padding:56px 0 8px;border-top:1px solid var(--line)}
-section>h2{font-size:clamp(28px,6vw,40px);margin-bottom:10px}
-section>p.lead{color:var(--mute);margin:0 0 24px;max-width:36em}
-.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
-button{font:inherit;cursor:pointer}
-.btn{background:var(--teal);color:var(--bg);border:0;border-radius:10px;padding:12px 20px;font-weight:600}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn:focus-visible,.opt:focus-visible,.err:focus-visible,.stepper button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.bar{height:6px;background:var(--line);border-radius:3px;margin-bottom:20px}.bar i{display:block;height:100%;background:var(--gold);border-radius:3px;transition:width .25s}
-.q{font:700 22px/1.3 var(--serif);margin:0 0 16px}
-.opt{display:block;width:100%;text-align:left;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px}
-.opt:hover{border-color:var(--gold);background:var(--goldbg)}
-.res h3{font-size:32px;margin:6px 0 8px}.res .step{display:inline-block;background:var(--goldbg);padding:4px 12px;border-radius:99px;font-weight:600;margin:6px 0 14px}
-.ad{font-size:19px;line-height:2}
-.e.on{background:var(--goldbg);border-bottom:2px solid var(--gold)}
-.err{border-bottom:2px dashed var(--mute);cursor:pointer}.err:hover{background:var(--goldbg)}
-.err.found{background:var(--goldbg);border-bottom:2px solid var(--gold);cursor:default}
-.count{font-weight:600;margin:18px 0 8px}
-#notes{padding-left:20px;margin:0}#notes li{margin-bottom:6px}
-.deal{display:grid;gap:14px;margin:18px 0}
-@media(min-width:640px){.deal{grid-template-columns:1fr 1fr}}
-.deal div{border-radius:12px;padding:18px;border:1px solid var(--line);min-height:112px}
-.deal small{display:block;color:var(--mute);font-weight:500;margin-bottom:6px}
-.deal .o{background:var(--card)}.deal .c{background:var(--goldbg)}
-.deal p{font:700 20px/1.3 var(--serif);margin:0}
-.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-#clock{font:700 40px/1 var(--serif);min-width:2.4em}
-.flow{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.flow li{position:relative;padding:18px 20px 18px 64px;background:var(--card);border:1px solid var(--line);margin-top:-1px}
-.flow li:first-child{border-radius:14px 14px 0 0}.flow li:last-child{border-radius:0 0 14px 14px}
-.flow li:before{content:counter(s);counter-increment:s;position:absolute;left:18px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:var(--bg);display:grid;place-items:center;font-weight:600}
-.flow{counter-reset:s}.flow h3{font-size:20px}.flow p{margin:2px 0 0;color:var(--mute)}.flow b{color:var(--gold);font-weight:600}
-.result{margin-top:16px;padding:18px 20px;border-radius:14px;background:var(--goldbg);font-weight:500}
-.rules{display:grid;gap:12px;padding:0;margin:0;list-style:none}
-.rules li{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:10px;padding:14px 18px}
-.rules b{font-family:var(--serif);font-size:19px}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
-th{color:var(--mute);font-weight:500;font-size:15px}
-.stepper{display:inline-flex;align-items:center;gap:6px}
-.stepper button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:18px}
-.stepper output{min-width:2ch;text-align:center;font-weight:600}
-.pb{height:6px;background:var(--line);border-radius:3px;margin-top:6px;min-width:70px}.pb i{display:block;height:100%;background:var(--ok);border-radius:3px;width:0}
-footer{text-align:center;color:var(--mute);padding:40px 20px;border-top:1px solid var(--line)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i{transition:none}}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;font-family:Georgia,"Times New Roman",serif;background:#0b2a20;background:radial-gradient(circle at 50% 0,#1b6b4d,#0b2a20 70%);color:#fff8ec;overflow-x:hidden}
+.card{position:relative;z-index:2;max-width:440px;width:100%;background:#fff8ec;color:#5a1620;border-radius:22px;padding:34px 26px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.45);border:6px double #c8963e}
+.emoji{font-size:54px;line-height:1}
+h1{margin:10px 0 4px;font-size:32px;color:#a3172b}
+.sub{margin:0 0 18px;font-size:16px;color:#7a4b3a}
+.info{display:flex;gap:10px;justify-content:center;margin-bottom:20px}
+.info div{flex:1;background:#f6e4c3;border-radius:12px;padding:10px 6px;font-size:14px}
+.info b{display:block;font-size:20px;color:#a3172b}
+.wish{font-size:15px;line-height:1.5;font-style:italic;color:#7a4b3a;margin:0 0 20px}
+.lbl{font-size:15px;margin:0 0 10px}
+.names{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:20px}
+.names button{font:inherit;font-size:16px;padding:9px 16px;border-radius:999px;border:2px solid #1b6b4d;background:#fff;color:#1b6b4d;cursor:pointer}
+.names button.on{background:#1b6b4d;color:#fff}
+.names button:disabled{opacity:.4;cursor:default}
+.go{font:inherit;font-size:18px;width:100%;padding:14px;border:0;border-radius:14px;background:#a3172b;color:#fff;cursor:pointer}
+.go:disabled{opacity:.45;cursor:default}
+.res{margin-top:20px;display:none;background:#e8f3ec;border-radius:14px;padding:18px}
+.res .who{font-size:34px;color:#a3172b;margin:6px 0;font-weight:bold}
+.res small{color:#5b5b5b;display:block;margin-top:8px}
+.flake{position:fixed;top:-20px;z-index:1;color:#fff;opacity:.8;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh)}}
 </style>
 </head>
 <body>
-<nav>
-<a href="#test">Тест</a><a href="#errors">7 ошибок</a><a href="#game">Продай за 60 секунд</a><a href="#flow">Как мы зарабатываем</a>
-</nav>
-<header>
-<p class="a">Агентство «Золотая середина»</p>
-<h1>Мы — команда</h1>
-<p class="s">Материалы к встрече: пройдите тест, найдите ошибки в объявлении, потренируйтесь продавать и сохраните правила команды.</p>
-<div class="mean" aria-hidden="true"><i></i><b></b></div>
-</header>
-<main>
-
-<section id="test">
-<h2>Твоя роль в команде</h2>
-<p class="lead">Восемь вопросов. Выбирайте то, что ближе всего к вам.</p>
-<div class="box" id="tbox"></div>
-</section>
-
-<section id="errors">
-<h2>Найди 7 ошибок в объявлении</h2>
-<p class="lead">Прочитайте объявление и найдите все ошибки. Отмечайте их на бумаге. Когда время выйдет, ошибки подсветятся и вы проверите себя.</p>
-<div class="box">
-<div class="ad" id="ad">
-<b>ПРОДАЁТСЯ</b> уютная 2-комнатная квартира в <span class="e">НОВОСТРОЙКЕ (дом 1974 года постройки)</span>.<br>
-Общая площадь 54 м², <span class="e">жилая 62 м²</span>, кухня 9 м².<br>
-Квартира на <span class="e">3 этаже 9-этажного дома, дом пятиэтажный</span>, лифт есть.<br>
-Окна выходят во двор, а <span class="e">из кухни открывается вид на шумную трассу</span>.<br>
-<span class="e">Евроремонт, требуется капитальный ремонт</span>.<br>
-Рядом школа, детский сад, <span class="e">до метро 5 минут пешком (3 км)</span>.<br>
-Цена: 5 400 000 ₽ (<span class="e">120 000 ₽ за м²</span>)
+<div class="card">
+  <div class="emoji">🎅🎁</div>
+  <h1>Тайный Санта</h1>
+  <p class="sub">С Новым годом, дорогие мои!</p>
+  <div class="info"><div>Обмен подарками<b>26 декабря</b></div></div>
+  <p class="wish">26 декабря на нашем новогоднем корпоративе в «Лес-Лис» мы соберёмся вместе и принесём свои подарки и хорошее настроение. Пусть каждый подарок будет сделан с теплом и останется в сердце надолго. Это наше маленькое таинство и наша добрая традиция. ✨</p>
+  <p class="lbl">Выбери своё имя:</p>
+  <div class="names" id="names"></div>
+  <button class="go" id="go" disabled>Узнать, кому я дарю</button>
+  <div class="res" id="res">Ты даришь подарок:<div class="who" id="who"></div><small>Это имя закрепляется за тобой на этом телефоне. Никому не говори, это тайна!</small></div>
 </div>
-<div class="row" style="margin-top:22px">
-<button class="btn" id="eGo">Запустить 2 минуты</button>
-<span id="eClock" style="font:700 32px/1 var(--serif)">2:00</span>
-</div>
-<ol id="notes" style="margin:18px 0 0;padding-left:20px"></ol>
-</div>
-</section>
-
-<section id="game">
-<h2>Продай за 60 секунд</h2>
-<p class="lead">Игра в парах. Разбейтесь на команды по два человека и сядьте друг напротив друга.</p>
-<div class="box">
-<ol style="margin:0 0 20px;padding-left:22px">
-<li>Один в паре продавец, другой клиент.</li>
-<li>Нажмите «Новая карточка». Продавец смотрит на объект, клиент на неудобный вопрос.</li>
-<li>Нажмите «Старт». У продавца 60 секунд, чтобы ответить на вопрос и продать объект.</li>
-<li>Поменяйтесь ролями и возьмите новую карточку.</li>
-</ol>
-<div class="deal">
-<div class="o"><small>Продавцу: объект</small><p id="obj">Нажмите «Новая карточка»</p></div>
-<div class="c"><small>Клиенту: вопрос</small><p id="ask">…</p></div>
-</div>
-<div class="row">
-<button class="btn" id="draw">Новая карточка</button>
-<button class="btn alt" id="go">Старт</button>
-<span id="clock" aria-live="off">60</span>
-</div>
-</div>
-</section>
-
-<section id="flow">
-<h2>Как мы зарабатываем вместе</h2>
-<p class="lead">Один объект проходит четыре шага. Каждый шаг делает свой человек, а результат общий.</p>
-<ol class="flow">
-<li><h3>Привлечь</h3><p>Находим объект и красиво подаём его. Роль: <b>генератор идей</b></p></li>
-<li><h3>Показать</h3><p>Встречаем клиента, ведём разговор. Роль: <b>лидер</b></p></li>
-<li><h3>Договориться</h3><p>Находим цену, устраивающую обе стороны. Роль: <b>переговорщик</b></p></li>
-<li><h3>Довести</h3><p>Документы, сроки, точность. Роль: <b>надёжный исполнитель</b></p></li>
-</ol>
-<div class="result">Результат: довольный клиент, закрытая сделка, общая радость и деньги для всей команды.</div>
-</section>
-
-</main>
-<footer>Агентство «Золотая середина» · Вместе мы можем всё</footer>
-
 <script>
-var $=function(s){return document.querySelector(s)};
-/* ---------- Тест ---------- */
-var Q=[
-["В агентстве появилась новая задача. Ты…",["берёшь руководство на себя","придумываешь необычный способ","спрашиваешь, кто что думает","спокойно ждёшь чёткого задания"]],
-["Клиент нервничает и торгуется. Ты…",["жёстко держишь позицию","предлагаешь нестандартный вариант сделки","находишь компромисс для обеих сторон","точно следуешь договору"]],
-["На встрече коллег ты чаще всего…",["задаёшь тон","выдаёшь идеи","миришь спорщиков","записываешь договорённости"]],
-["Твоя сильная сторона:",["решительность","фантазия","умение слушать","надёжность"]],
-["Идеальный выходной после тяжёлой недели:",["соревнование или спорт","что-то новое, необычное","встреча с друзьями","дом, порядок, привычные дела"]],
-["Коллега допустил ошибку. Ты…",["говоришь прямо","предлагаешь, как можно было иначе","поддерживаешь и успокаиваешь","тихо помогаешь исправить"]],
-["Что для тебя главное в работе?",["результат","интерес","отношения с людьми","порядок и стабильность"]],
-["Друзья описали бы тебя как…",["лидера","выдумщика","душу компании","опору"]]];
-var R=[
-["Лидер","Ведёт за собой, берёт ответственность.","Показать"],
-["Генератор идей","Видит то, чего не видят другие.","Привлечь"],
-["Переговорщик","Объединяет людей, гасит конфликты.","Договориться"],
-["Надёжный исполнитель","На него можно положиться.","Довести"]];
-var qi=0,sc=[0,0,0,0];
-function tRender(){
- var b=$("#tbox");
- if(qi<Q.length){
-  b.innerHTML='<div class="bar"><i style="width:'+(qi/Q.length*100)+'%"></i></div><p class="q">'+(qi+1)+'. '+Q[qi][0]+'</p>';
-  Q[qi][1].forEach(function(t,i){
-   var o=document.createElement("button");o.className="opt";o.textContent=t;
-   o.onclick=function(){sc[i]++;qi++;tRender()};b.appendChild(o)});
- }else{
-  var m=Math.max.apply(null,sc),h='<div class="res"><p style="margin:0;color:var(--mute)">Ваша роль в команде</p>';
-  sc.forEach(function(v,i){if(v==m){h+='<h3>'+R[i][0]+'</h3><p style="margin:0">'+R[i][1]+'</p><span class="step">Ваш шаг: «'+R[i][2]+'»</span><br>'}});
-  h+='<p>Букв А: '+sc[0]+', Б: '+sc[1]+', В: '+sc[2]+', Г: '+sc[3]+'. Нужны все четыре роли. Вместе мы можем всё.</p><button class="btn alt" id="tAgain">Пройти ещё раз</button></div>';
-  b.innerHTML=h;$("#tAgain").onclick=function(){qi=0;sc=[0,0,0,0];tRender()};
- }}
-tRender();
-/* ---------- Таймер ошибок ---------- */
-var N=["Новостройка, а дом 1974 года.","Жилая площадь (62 м²) больше общей (54 м²).","Девять этажей и «пятиэтажный» дом одновременно.","Окна во двор, и тут же вид на шумную трассу.","Евроремонт и капитальный ремонт исключают друг друга.","«5 минут пешком», но это 3 км.","5 400 000 / 54 = 100 000 ₽ за м², а не 120 000 ₽."];
-var et=null;
-function eReveal(){
- document.querySelectorAll(".e").forEach(function(x){x.classList.add("on")});
- $("#notes").innerHTML=N.map(function(t){return"<li>"+t+"</li>"}).join("");}
-$("#eGo").onclick=function(){
- if(et)clearInterval(et);
- document.querySelectorAll(".e").forEach(function(x){x.classList.remove("on")});$("#notes").innerHTML="";
- var t=120;function show(){var m=Math.floor(t/60),x=t%60;$("#eClock").textContent=t>0?m+":"+(x<10?"0":"")+x:"Время!"}
- show();et=setInterval(function(){t--;show();if(t<=0){clearInterval(et);et=null;eReveal()}},1000)};
-/* ---------- Игра ---------- */
-var C=[["Студия 25 м² у метро, 4 млн ₽","А почему так мало места?"],["Дом с участком за городом, 8 соток","А как зимой добираться?"],["3-комнатная в панельном доме, 1 этаж","А не шумно на первом этаже?"],["Квартира с видом на парк, без ремонта","А сколько ещё вложить в ремонт?"],["Новостройка, сдача через год","А вдруг не достроят?"],["Коммерческое помещение 40 м² на оживлённой улице","А кто мой клиент здесь?"]];
-var last=-1,tm=null;
-function stop(){clearInterval(tm);tm=null}
-$("#draw").onclick=function(){var i;do{i=Math.floor(Math.random()*C.length)}while(i==last);last=i;$("#obj").textContent=C[i][0];$("#ask").textContent=C[i][1];stop();$("#clock").textContent="60"};
-$("#go").onclick=function(){
- if(tm)return;var t=60;$("#clock").textContent=t;
- tm=setInterval(function(){t--;$("#clock").textContent=t>0?t:"Меняйтесь!";if(t<=0)stop()},1000)};
+var P={olesya:"Олеся",alexandr:"Александр",natalya:"Наталья",ekaterina:"Екатерина",elena:"Елена"};
+var T={olesya:"ZWxlbmE=",alexandr:"ZWthdGVyaW5h",ekaterina:"bmF0YWx5YQ==",natalya:"b2xlc3lh",elena:"YWxleGFuZHI="};
+var me=null;
+function $(id){return document.getElementById(id)}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+for(var i=0;i<22;i++){var f=document.createElement("div");f.className="flake";f.textContent="❄";f.style.left=Math.random()*100+"vw";f.style.fontSize=(10+Math.random()*16)+"px";f.style.animationDuration=(7+Math.random()*9)+"s";f.style.animationDelay=(-Math.random()*12)+"s";document.body.appendChild(f)}
+function show(){$("who").textContent=P[atob(T[me])];$("res").style.display="block"}
+function lock(){var bs=$("names").children;for(var i=0;i<bs.length;i++){bs[i].disabled=bs[i].dataset.k!==me}$("go").disabled=true}
+Object.keys(P).forEach(function(k){var b=document.createElement("button");b.textContent=P[k];b.dataset.k=k;b.onclick=function(){me=k;var bs=$("names").children;for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i]===b);$("go").disabled=false};$("names").appendChild(b)});
+$("go").onclick=function(){if(!me)return;ls("santa_me",me);show();lock()};
+var s=ls("santa_me");
+if(s&&P[s]){me=s;var bs=$("names").children;for(var i=0;i<bs.length;i++)bs[i].classList.toggle("on",bs[i].dataset.k===me);show();lock()}
 </script>
 </body>
 </html>
